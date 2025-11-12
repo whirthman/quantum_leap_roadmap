@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object-Oriented Design Syllabus</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #0f172a; color: #f8fafc; }
+        .container-card { background-color: #1e293b; border-left: 5px solid #06b6d4; }
+        .header-bg { background-color: #1f2937; }
+        .badge { background-color: #06b6d4; }
+    </style>
+</head>
+<body class="p-6 sm:p-12">
+    <div class="max-w-4xl mx-auto">
+        <header class="mb-8 header-bg p-4 rounded-xl shadow-lg">
+            <a href="logical_programming_plan.html" class="text-sm text-gray-400 hover:text-white transition duration-200 block mb-2">← Back to Logical Programming Dashboard</a>
+            <h1 class="text-4xl font-extrabold text-[#06b6d4] mb-2">📐 5. Object-Oriented Design</h1>
+            <p class="text-xl text-gray-300">Building maintainable, flexible, and robust software architecture.</p>
+        </header>
+
+        <div class="container-card rounded-xl p-8 shadow-2xl space-y-6">
+            <p class="text-lg text-gray-300">Design patterns and principles provide standardized solutions to common architectural problems, ensuring your code remains clean as projects scale.</p>
+
+            <h2 class="text-2xl font-bold text-[#10b981] pt-4 border-t border-gray-700">Course Breakdown</h2>
+
+            <!-- Unit 1: Core Principles -->
+            <div class="p-4 rounded-lg bg-gray-800/50">
+                <span class="text-sm font-semibold badge rounded-full px-3 py-1 mb-2 inline-block">Unit 1: SOLID & OOP</span>
+                <h3 class="text-xl font-semibold mb-2">Foundational Design Principles</h3>
+                <ul class="list-disc pl-6 text-gray-400 space-y-1 text-sm">
+                    <li>The Four Pillars of OOP: Encapsulation, Inheritance, Abstraction, Polymorphism.</li>
+                    <li>**SOLID Principles** (Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, Dependency Inversion).</li>
+                    <li>Law of Demeter (Principle of Least Knowledge).</li>
+                    <li>**Goal:** Designing clear, decoupled class structures.</li>
+                </ul>
+            </div>
+
+            <!-- Unit 2: Creational Patterns -->
+            <div class="p-4 rounded-lg bg-gray-800/50">
+                <span class="text-sm font-semibold badge rounded-full px-3 py-1 mb-2 inline-block">Unit 2: Object Creation</span>
+                <h3 class="text-xl font-semibold mb-2">Creational Patterns</h3>
+                <ul class="list-disc pl-6 text-gray-400 space-y-1 text-sm">
+                    <li>**Factory Method:** Creating objects without exposing the instantiation logic.</li>
+                    <li>**Singleton:** Ensuring a class has only one instance (useful for logging or configuration managers).</li>
+                    <li>Builder Pattern (optional).</li>
+                    <li>**Goal:** Controlling object instantiation for configuration and efficiency.</li>
+                </ul>
+            </div>
+
+            <!-- Unit 3: Structural & Behavioral Patterns -->
+            <div class="p-4 rounded-lg bg-gray-800/50">
+                <span class="text-sm font-semibold badge rounded-full px-3 py-1 mb-2 inline-block">Unit 3: Architecture & Interaction</span>
+                <h3 class="text-xl font-semibold mb-2">Key Structural and Behavioral Patterns</h3>
+                <ul class="list-disc pl-6 text-gray-400 space-y-1 text-sm">
+                    <li>**Adapter/Facade:** Simplifying or integrating complex systems.</li>
+                    <li>**Observer:** Defining a one-to-many dependency (crucial for event-driven systems like UIs or trading bots).</li>
+                    <li>Strategy/State Patterns.</li>
+                    <li>**Goal:** Standardizing communication between different parts of a large system.</li>
+                </ul>
+            </div>
+            
+        </div>
+    </div>
+</body>
+</html>

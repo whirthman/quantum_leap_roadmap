@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Fundamentals Syllabus</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #0f172a; color: #f8fafc; }
+        .container-card { background-color: #1e293b; border-left: 5px solid #06b6d4; }
+        .header-bg { background-color: #1f2937; }
+        .badge { background-color: #06b6d4; }
+    </style>
+</head>
+<body class="p-6 sm:p-12">
+    <div class="max-w-4xl mx-auto">
+        <header class="mb-8 header-bg p-4 rounded-xl shadow-lg">
+            <a href="logical_programming_plan.html" class="text-sm text-gray-400 hover:text-white transition duration-200 block mb-2">← Back to Logical Programming Dashboard</a>
+            <h1 class="text-4xl font-extrabold text-[#06b6d4] mb-2">🐍 1. Python Fundamentals</h1>
+            <p class="text-xl text-gray-300">Mastering Python for data science, ML, and scalable backends.</p>
+        </header>
+
+        <div class="container-card rounded-xl p-8 shadow-2xl space-y-6">
+            <p class="text-lg text-gray-300">Python is the lingua franca of this roadmap. Focus on writing **Pythonic** code—clean, readable, and highly efficient.</p>
+
+            <h2 class="text-2xl font-bold text-[#10b981] pt-4 border-t border-gray-700">Course Breakdown</h2>
+
+            <!-- Unit 1: Syntax and Structure -->
+            <div class="p-4 rounded-lg bg-gray-800/50">
+                <span class="text-sm font-semibold badge rounded-full px-3 py-1 mb-2 inline-block">Unit 1: Core Idioms</span>
+                <h3 class="text-xl font-semibold mb-2">Data Types, Control Flow, and Functions</h3>
+                <ul class="list-disc pl-6 text-gray-400 space-y-1 text-sm">
+                    <li>Built-in types: `list`, `dict`, `set`, `tuple`, and when to use each (e.g., `tuple` for immutability).</li>
+                    <li>List comprehensions, dictionary comprehensions, and generator expressions.</li>
+                    <li>Scope (LEGB rule) and function argument packing/unpacking (`*args`, `**kwargs`).</li>
+                    <li>**Goal:** Writing concise, single-line data transformations.</li>
+                </ul>
+            </div>
+
+            <!-- Unit 2: Object-Oriented Programming (OOP) -->
+            <div class="p-4 rounded-lg bg-gray-800/50">
+                <span class="text-sm font-semibold badge rounded-full px-3 py-1 mb-2 inline-block">Unit 2: OOP & Modularity</span>
+                <h3 class="text-xl font-semibold mb-2">Classes, Inheritance, and Modules</h3>
+                <ul class="list-disc pl-6 text-gray-400 space-y-1 text-sm">
+                    <li>Defining classes, instance methods, and class methods.</li>
+                    <li>Magic Methods (`__init__`, `__str__`, `__repr__`) and operator overloading.</li>
+                    <li>Understanding decorators, context managers (`with` statements), and generators.</li>
+                    <li>**Goal:** Structuring large projects using classes and package imports.</li>
+                </ul>
+            </div>
+
+            <!-- Unit 3: Advanced Python -->
+            <div class="p-4 rounded-lg bg-gray-800/50">
+                <span class="text-sm font-semibold badge rounded-full px-3 py-1 mb-2 inline-block">Unit 3: Efficiency & I/O</span>
+                <h3 class="text-xl font-semibold mb-2">Concurrency, I/O, and Performance</h3>
+                <ul class="list-disc pl-6 text-gray-400 space-y-1 text-sm">
+                    <li>Basic File I/O (reading and writing CSV/JSON).</li>
+                    <li>Error handling (`try...except...finally`) and creating custom exceptions.</li>
+                    <li>Introduction to asynchronous programming (`async/await`) and thread/multiprocess concepts (for trading).</li>
+                    <li>**Goal:** Writing robust, non-blocking code that handles external resources.</li>
+                </ul>
+            </div>
+            
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logic Programming (Prolog) Syllabus</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #0f172a; color: #f8fafc; }
+        .container-card { background-color: #1e293b; border-left: 5px solid #10b981; }
+        .header-bg { background-color: #1f2937; }
+        .badge { background-color: #10b981; }
+    </style>
+</head>
+<body class="p-6 sm:p-12">
+    <div class="max-w-4xl mx-auto">
+        <header class="mb-8 header-bg p-4 rounded-xl shadow-lg">
+            <a href="logical_programming_plan.html" class="text-sm text-gray-400 hover:text-white transition duration-200 block mb-2">← Back to Logical Programming Dashboard</a>
+            <h1 class="text-4xl font-extrabold text-[#10b981] mb-2">💡 6. Logic Programming (Prolog)</h1>
+            <p class="text-xl text-gray-300">The shift to declarative problem-solving and automated inference.</p>
+        </header>
+
+        <div class="container-card rounded-xl p-8 shadow-2xl space-y-6">
+            <p class="text-lg text-gray-300">Prolog teaches you to define **what** a problem is, not **how** to solve it. This is invaluable for complex scheduling, natural language processing, and rule-based systems.</p>
+
+            <h2 class="text-2xl font-bold text-[#06b6d4] pt-4 border-t border-gray-700">Course Breakdown</h2>
+
+            <!-- Unit 1: Core Declarative Syntax -->
+            <div class="p-4 rounded-lg bg-gray-800/50">
+                <span class="text-sm font-semibold badge rounded-full px-3 py-1 mb-2 inline-block">Unit 1: Facts, Rules, and Queries</span>
+                <h3 class="text-xl font-semibold mb-2">The Knowledge Base</h3>
+                <ul class="list-disc pl-6 text-gray-400 space-y-1 text-sm">
+                    <li>Defining **Facts** (e.g., `parent(pam, bob).`).</li>
+                    <li>Defining **Rules** (e.g., `father(X, Y) :- parent(X, Y), male(X).`).</li>
+                    <li>Executing **Queries** and interpreting the results (instantiations).</li>
+                    <li>Understanding Atoms (lowercase) vs. Variables (uppercase).</li>
+                    <li>**Goal:** Building a simple relational database using logic.</li>
+                </ul>
+            </div>
+
+            <!-- Unit 2: Execution and Control -->
+            <div class="p-4 rounded-lg bg-gray-800/50">
+                <span class="text-sm font-semibold badge rounded-full px-3 py-1 mb-2 inline-block">Unit 2: Unification and Backtracking</span>
+                <h3 class="text-xl font-semibold mb-2">How Prolog Thinks</h3>
+                <ul class="list-disc pl-6 text-gray-400 space-y-1 text-sm">
+                    <li>The process of **Unification** (pattern matching).</li>
+                    <li>The **Backtracking** mechanism for finding all solutions.</li>
+                    <li>Controlling flow with the **Cut (`!`)** and `fail` predicates.</li>
+                    <li>Arithmetic built-ins (e.g., `is`, `+`, `-`) and comparison operators.</li>
+                    <li>**Goal:** Debugging the execution trace and managing search space.</li>
+                </ul>
+            </div>
+
+            <!-- Unit 3: Structures and Advanced Topics -->
+            <div class="p-4 rounded-lg bg-gray-800/50">
+                <span class="text-sm font-semibold badge rounded-full px-3 py-1 mb-2 inline-block">Unit 3: Recursion and Data</span>
+                <h3 class="text-xl font-semibold mb-2">Lists and Predicates</h3>
+                <ul class="list-disc pl-6 text-gray-400 space-y-1 text-sm">
+                    <li>Representing data using Lists (`[H|T]`).</li>
+                    <li>Writing recursive predicates for list processing (e.g., `member/2`, `append/3`).</li>
+                    <li>Input/Output (I/O) and basic File Handling.</li>
+                    <li>Introduction to constraint logic programming (CLP).</li>
+                    <li>**Goal:** Implementing recursive algorithms in a declarative style.</li>
+                </ul>
+            </div>
+            
+        </div>
+    </div>
+</body>
+</html>

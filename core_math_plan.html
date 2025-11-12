@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Core Mathematical Foundations: The Launch Pad</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'launch-primary': '#4f46e5', // Indigo-600
+                        'launch-accent': '#059669',  // Emerald-600
+                        'background-deep': '#0f172a', // Deep Blue Slate
+                        'card-base': '#1e293b',
+                        'text-light': '#f8fafc',
+                        'text-muted': '#94a3b8',
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .radial-bg {
+            background-image: radial-gradient(at 50% 10%, #1e3a8a 0%, #0f172a 70%);
+        }
+        .module-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+        }
+        .module-card:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 10px 20px rgba(79, 70, 229, 0.4);
+            border-color: #4f46e5;
+        }
+        .icon-shadow {
+            text-shadow: 0 0 15px rgba(248, 250, 252, 0.7);
+        }
+    </style>
+</head>
+<body class="radial-bg min-h-screen p-6 sm:p-12 text-text-light">
+
+    <div class="max-w-7xl mx-auto">
+        
+        <!-- Header -->
+        <header class="text-center mb-16">
+            <a href="index.html" class="inline-flex items-center text-launch-accent hover:text-launch-primary transition duration-300 mb-4 text-sm font-semibold">
+                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                Back to Quantum Leap Roadmap
+            </a>
+            <h1 class="text-5xl sm:text-7xl font-extrabold text-launch-primary tracking-tight mb-4">
+                Mathematical Foundations
+            </h1>
+            <p class="text-2xl text-text-muted">The six pillars for Machine Learning, Algorithms, and Quant Development.</p>
+        </header>
+        
+        <!-- Catchy Image / Visual Break -->
+        <div class="text-center my-8">
+            
+        </div>
+
+        <!-- Module Grid (Interactive Links) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+            
+            <!-- 1. Logic & Discrete Math -->
+            <a href="logic_discrete_math_plan.html" class="module-card bg-card-base rounded-2xl p-6 border-2 border-card-base hover:border-launch-primary transition duration-300">
+                <p class="text-5xl mb-3 icon-shadow">🧩</p>
+                <h3 class="text-2xl font-bold text-text-light mb-2">1. Logic & Discrete Math</h3>
+                <p class="text-text-muted text-sm">The language of computer science and algorithmic complexity.</p>
+            </a>
+
+            <!-- 2. Statistics & Probability -->
+            <a href="statistics_probability_plan.html" class="module-card bg-card-base rounded-2xl p-6 border-2 border-card-base hover:border-launch-accent transition duration-300">
+                <p class="text-5xl mb-3 icon-shadow">📊</p>
+                <h3 class="text-2xl font-bold text-text-light mb-2">2. Statistics & Probability</h3>
+                <p class="text-text-muted text-sm">Modeling uncertainty and interpreting real-world data.</p>
+            </a>
+
+            <!-- 3. Linear Algebra -->
+            <a href="linear_algebra_plan.html" class="module-card bg-card-base rounded-2xl p-6 border-2 border-card-base hover:border-launch-primary transition duration-300">
+                <p class="text-5xl mb-3 icon-shadow">📈</p>
+                <h3 class="text-2xl font-bold text-text-light mb-2">3. Linear Algebra</h3>
+                <p class="text-text-muted text-sm">The foundation for Machine Learning vectors, matrices, and tensors.</p>
+            </a>
+
+            <!-- 4. Calculus -->
+            <a href="calculus_plan.html" class="module-card bg-card-base rounded-2xl p-6 border-2 border-card-base hover:border-launch-accent transition duration-300">
+                <p class="text-5xl mb-3 icon-shadow">➗</p>
+                <h3 class="text-2xl font-bold text-text-light mb-2">4. Calculus</h3>
+                <p class="text-text-muted text-sm">Understanding rates of change and optimization (Gradient Descent).</p>
+            </a>
+
+            <!-- 5. Trigonometry -->
+            <a href="trigonometry_plan.html" class="module-card bg-card-base rounded-2xl p-6 border-2 border-card-base hover:border-launch-primary transition duration-300">
+                <p class="text-5xl mb-3 icon-shadow">📐</p>
+                <h3 class="text-2xl font-bold text-text-light mb-2">5. Trigonometry</h3>
+                <p class="text-text-muted text-sm">Analyzing cycles, waves, and spatial relationships.</p>
+            </a>
+
+            <!-- 6. Sequences & Series -->
+            <a href="sequences_series_plan.html" class="module-card bg-card-base rounded-2xl p-6 border-2 border-card-base hover:border-launch-accent transition duration-300">
+                <p class="text-5xl mb-3 icon-shadow">♾️</p>
+                <h3 class="text-2xl font-bold text-text-light mb-2">6. Sequences & Series</h3>
+                <p class="text-text-muted text-sm">Tools for financial modeling and function approximation.</p>
+            </a>
+            
+        </div>
+        
+        <footer class="text-center pt-8 border-t border-gray-700/50">
+             <p class="text-sm text-text-muted">&copy; Roadmap 2024. Dive deep into a module by clicking its card.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>

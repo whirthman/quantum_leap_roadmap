@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Languages & Frameworks Comparison Syllabus</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #0f172a; color: #f8fafc; }
+        .container-card { background-color: #1e293b; border-left: 5px solid #06b6d4; }
+        .header-bg { background-color: #1f2937; }
+        .badge { background-color: #06b6d4; }
+    </style>
+</head>
+<body class="p-6 sm:p-12">
+    <div class="max-w-4xl mx-auto">
+        <header class="mb-8 header-bg p-4 rounded-xl shadow-lg">
+            <a href="backend_development_plan.html" class="text-sm text-gray-400 hover:text-white transition duration-200 block mb-2">← Back to Backend Dashboard</a>
+            <h1 class="text-4xl font-extrabold text-[#06b6d4] mb-2">🚀 B. Languages & Frameworks</h1>
+            <p class="text-xl text-gray-300">Comparing approaches: full-stack MVC, micro-frameworks, and asynchronous I/O.</p>
+        </header>
+
+        <div class="container-card rounded-xl p-8 shadow-2xl space-y-6">
+            <p class="text-lg text-gray-300">The goal here is not to master all three, but to understand their **philosophies** (e.g., monolithic vs. microservices) and pick the right tool for the job.</p>
+
+            <h2 class="text-2xl font-bold text-[#10b981] pt-4 border-t border-gray-700">Course Breakdown (Sections B1 - B3)</h2>
+
+            <!-- B1. PHP & Laravel -->
+            <div class="p-4 rounded-lg bg-gray-800/50">
+                <span class="text-sm font-semibold badge rounded-full px-3 py-1 mb-2 inline-block">B1. PHP Ecosystem (Laravel)</span>
+                <h3 class="text-xl font-semibold mb-2">Enterprise-Grade MVC</h3>
+                <ul class="list-disc pl-6 text-gray-400 space-y-1 text-sm">
+                    <li>**MVC Architecture**: Controllers, Models, Views, and the relationship between them.</li>
+                    <li>Laravel's **Routing** and Middleware configuration.</li>
+                    <li>**Eloquent ORM**: Database interactions and object mapping.</li>
+                </ul>
+            </div>
+
+            <!-- B2. Python (Flask / Django) -->
+            <div class="p-4 rounded-lg bg-gray-800/50">
+                <span class="text-sm font-semibold badge rounded-full px-3 py-1 mb-2 inline-block">B2. Python Ecosystem</span>
+                <h3 class="text-xl font-semibold mb-2">Data Science & Scalable Backends</h3>
+                <ul class="list-disc pl-6 text-gray-400 space-y-1 text-sm">
+                    <li>**Flask**: Building simple, lightweight REST APIs (perfect for trading bots).</li>
+                    <li>**Django**: Understanding its batteries-included, full-featured structure.</li>
+                    <li>**ORM & Migrations**: Managing database schema changes safely.</li>
+                </ul>
+            </div>
+
+            <!-- B3. Node.js & Express.js -->
+            <div class="p-4 rounded-lg bg-gray-800/50">
+                <span class="text-sm font-semibold badge rounded-full px-3 py-1 mb-2 inline-block">B3. JavaScript Ecosystem</span>
+                <h3 class="text-xl font-semibold mb-2">Asynchronous & Real-Time</h3>
+                <ul class="list-disc pl-6 text-gray-400 space-y-1 text-sm">
+                    <li>The Node.js event loop and its single-threaded, non-blocking nature.</li>
+                    <li>**Express.js**: Setting up routing and middleware.</li>
+                    <li>Handling promises, `async/await`, and asynchronous I/O operations.</li>
+                </ul>
+            </div>
+            
+        </div>
+    </div>
+</body>
+</html>

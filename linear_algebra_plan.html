@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linear Algebra Syllabus</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #0f172a; color: #f8fafc; }
+        .container-card { background-color: #1e293b; border-left: 5px solid #4f46e5; }
+        .header-bg { background-color: #1f2937; }
+        .badge { background-color: #4f46e5; }
+    </style>
+</head>
+<body class="p-6 sm:p-12">
+    <div class="max-w-4xl mx-auto">
+        <header class="mb-8 header-bg p-4 rounded-xl shadow-lg">
+            <a href="core_math_plan.html" class="text-sm text-gray-400 hover:text-white transition duration-200 block mb-2">← Back to Math Dashboard</a>
+            <h1 class="text-4xl font-extrabold text-[#4f46e5] mb-2">📈 Linear Algebra</h1>
+            <p class="text-xl text-gray-300">The language of data structure and transformation.</p>
+        </header>
+        
+        <div class="text-center my-6">
+            [Image of vectors and matrices]
+        </div>
+
+        <div class="container-card rounded-xl p-8 shadow-2xl space-y-6">
+            <p class="text-lg text-gray-300">This is arguably the most critical math area for **Deep Learning**. Every image, text, and data point is represented as a matrix or vector, and every network layer performs a linear transformation.</p>
+
+            <h2 class="text-2xl font-bold text-[#059669] pt-4 border-t border-gray-700">Course Breakdown</h2>
+
+            <!-- Module 3.1: Core Structures -->
+            <div class="p-4 rounded-lg bg-gray-800/50">
+                <span class="text-sm font-semibold badge rounded-full px-3 py-1 mb-2 inline-block">Unit 1: Vectors & Matrices</span>
+                <h3 class="text-xl font-semibold mb-2">Operations and Geometry</h3>
+                <ul class="list-disc pl-6 text-gray-400 space-y-1 text-sm">
+                    <li>Vector addition, scaling, dot product, and cross product.</li>
+                    <li>Matrix multiplication and its interpretation as transformation.</li>
+                    <li>Calculating Determinant, Inverse, and Transpose.</li>
+                    <li>**Goal:** Implementing these operations efficiently using Python (NumPy).</li>
+                </ul>
+            </div>
+
+            <!-- Module 3.2: Systems -->
+            <div class="p-4 rounded-lg bg-gray-800/50">
+                <span class="text-sm font-semibold badge rounded-full px-3 py-1 mb-2 inline-block">Unit 2: Solving Equations</span>
+                <h3 class="text-xl font-semibold mb-2">Systems of Linear Equations</h3>
+                <ul class="list-disc pl-6 text-gray-400 space-y-1 text-sm">
+                    <li>Gaussian Elimination and Row Echelon Form.</li>
+                    <li>Understanding the concepts of consistency and rank.</li>
+                    <li>LU Decomposition for computational efficiency.</li>
+                    <li>**Goal:** Solving large systems that arise in data fitting and network analysis.</li>
+                </ul>
+            </div>
+
+            <!-- Module 3.3: Applications -->
+            <div class="p-4 rounded-lg bg-gray-800/50">
+                <span class="text-sm font-semibold badge rounded-full px-3 py-1 mb-2 inline-block">Unit 3: Decompositions & Spaces</span>
+                <h3 class="text-xl font-semibold mb-2">Eigenvectors and Subspaces</h3>
+                <ul class="list-disc pl-6 text-gray-400 space-y-1 text-sm">
+                    <li>Vector Spaces, Null Space, Column Space, and Basis.</li>
+                    <li>Finding **Eigenvalues and Eigenvectors**.</li>
+                    <li>Application to **Principal Component Analysis (PCA)** for dimensionality reduction.</li>
+                    <li>**Goal:** Decomposing complex data problems into simpler, orthogonal components.</li>
+                </ul>
+            </div>
+            
+        </div>
+    </div>
+</body>
+</html>

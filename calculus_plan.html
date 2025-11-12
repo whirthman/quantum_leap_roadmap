@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculus Syllabus</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #0f172a; color: #f8fafc; }
+        .container-card { background-color: #1e293b; border-left: 5px solid #059669; }
+        .header-bg { background-color: #1f2937; }
+        .badge { background-color: #059669; }
+    </style>
+</head>
+<body class="p-6 sm:p-12">
+    <div class="max-w-4xl mx-auto">
+        <header class="mb-8 header-bg p-4 rounded-xl shadow-lg">
+            <a href="core_math_plan.html" class="text-sm text-gray-400 hover:text-white transition duration-200 block mb-2">← Back to Math Dashboard</a>
+            <h1 class="text-4xl font-extrabold text-[#059669] mb-2">➗ Calculus</h1>
+            <p class="text-xl text-gray-300">Mastering the concepts of change, optimization, and accumulation.</p>
+        </header>
+
+        <div class="container-card rounded-xl p-8 shadow-2xl space-y-6">
+            <p class="text-lg text-gray-300">The essential skill from Calculus for ML is understanding the **Gradient**—how to find the direction of steepest ascent or descent in a high-dimensional space.</p>
+
+            <h2 class="text-2xl font-bold text-[#4f46e5] pt-4 border-t border-gray-700">Course Breakdown</h2>
+
+            <!-- Module 4.1: Differentiation -->
+            <div class="p-4 rounded-lg bg-gray-800/50">
+                <span class="text-sm font-semibold badge rounded-full px-3 py-1 mb-2 inline-block">Unit 1: The Derivative</span>
+                <h3 class="text-xl font-semibold mb-2">Single-Variable Differentiation</h3>
+                <ul class="list-disc pl-6 text-gray-400 space-y-1 text-sm">
+                    <li>Limits, continuity, and the definition of the derivative.</li>
+                    <li>Product Rule, Quotient Rule, and the **Chain Rule** (crucial for Backpropagation in Neural Networks).</li>
+                    <li>Optimization: Finding maxima and minima of functions.</li>
+                    <li>**Goal:** Calculating instantaneous rates of change and loss function slopes.</li>
+                </ul>
+            </div>
+
+            <!-- Module 4.2: Integration -->
+            <div class="p-4 rounded-lg bg-gray-800/50">
+                <span class="text-sm font-semibold badge rounded-full px-3 py-1 mb-2 inline-block">Unit 2: The Integral</span>
+                <h3 class="text-xl font-semibold mb-2">Integration and Accumulation</h3>
+                <ul class="list-disc pl-6 text-gray-400 space-y-1 text-sm">
+                    <li>Definite and indefinite integrals.</li>
+                    <li>The Fundamental Theorem of Calculus.</li>
+                    <li>Applications: Calculating area under curves (key for probability density functions).</li>
+                    <li>**Goal:** Understanding accumulation, essential for modeling total change over time.</li>
+                </ul>
+            </div>
+
+            <!-- Module 4.3: Multivariable -->
+            <div class="p-4 rounded-lg bg-gray-800/50">
+                <span class="text-sm font-semibold badge rounded-full px-3 py-1 mb-2 inline-block">Unit 3: Multivariable Calculus</span>
+                <h3 class="text-xl font-semibold mb-2">Partial Derivatives and Gradients</h3>
+                <ul class="list-disc pl-6 text-gray-400 space-y-1 text-sm">
+                    <li>Introduction to partial derivatives.</li>
+                    <li>The **Gradient Vector**: its definition and interpretation.</li>
+                    <li>Hessian Matrix (optional, for advanced Deep Learning).</li>
+                    <li>**Goal:** Mastering the math behind **Gradient Descent**, the core optimization algorithm in ML.</li>
+                </ul>
+            </div>
+            
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complexity & Analysis Syllabus</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #0f172a; color: #f8fafc; }
+        .container-card { background-color: #1e293b; border-left: 5px solid #10b981; }
+        .header-bg { background-color: #1f2937; }
+        .badge { background-color: #10b981; }
+    </style>
+</head>
+<body class="p-6 sm:p-12">
+    <div class="max-w-4xl mx-auto">
+        <header class="mb-8 header-bg p-4 rounded-xl shadow-lg">
+            <a href="logical_programming_plan.html" class="text-sm text-gray-400 hover:text-white transition duration-200 block mb-2">← Back to Logical Programming Dashboard</a>
+            <h1 class="text-4xl font-extrabold text-[#10b981] mb-2">⏱️ 4. Complexity & Analysis</h1>
+            <p class="text-xl text-gray-300">Quantifying performance for scalability and efficiency.</p>
+        </header>
+
+        <div class="container-card rounded-xl p-8 shadow-2xl space-y-6">
+            <p class="text-lg text-gray-300">Understanding complexity is what separates a novice programmer from an engineer capable of building **scalable and ultra-low latency systems** (crucial for quant work).</p>
+
+            <h2 class="text-2xl font-bold text-[#06b6d4] pt-4 border-t border-gray-700">Course Breakdown</h2>
+
+            <!-- Unit 1: Asymptotic Notation -->
+            <div class="p-4 rounded-lg bg-gray-800/50">
+                <span class="text-sm font-semibold badge rounded-full px-3 py-1 mb-2 inline-block">Unit 1: Big O, Omega, Theta</span>
+                <h3 class="text-xl font-semibold mb-2">Time and Space Complexity</h3>
+                <ul class="list-disc pl-6 text-gray-400 space-y-1 text-sm">
+                    <li>**Big O ($\mathcal{O}$):** Worst-case scenario upper bound.</li>
+                    <li>Big Omega ($\Omega$): Lower bound.</li>
+                    <li>Big Theta ($\Theta$): Tight bound (best and worst case are the same).</li>
+                    <li>Analyzing simple loops, nested loops, and recursive calls.</li>
+                    <li>**Goal:** Accurately calculating the complexity of any function you write.</li>
+                </ul>
+            </div>
+
+            <!-- Unit 2: Advanced Analysis -->
+            <div class="p-4 rounded-lg bg-gray-800/50">
+                <span class="text-sm font-semibold badge rounded-full px-3 py-1 mb-2 inline-block">Unit 2: Solving Recurrence</span>
+                <h3 class="text-xl font-semibold mb-2">Recurrence Relations and Master Theorem</h3>
+                <ul class="list-disc pl-6 text-gray-400 space-y-1 text-sm">
+                    <li>Defining recurrence relations for divide-and-conquer algorithms (e.g., Merge Sort).</li>
+                    <li>Solving recurrences using the **Master Theorem**.</li>
+                    <li>Analyzing amortized analysis (e.g., adding to a Python list).</li>
+                    <li>**Goal:** Deriving the complexity of recursive algorithms mathematically.</li>
+                </ul>
+            </div>
+
+            <!-- Unit 3: Class P, NP -->
+            <div class="p-4 rounded-lg bg-gray-800/50">
+                <span class="text-sm font-semibold badge rounded-full px-3 py-1 mb-2 inline-block">Unit 3: Problem Classes</span>
+                <h3 class="text-xl font-semibold mb-2">Intractability and Decision Problems</h3>
+                <ul class="list-disc pl-6 text-gray-400 space-y-1 text-sm">
+                    <li>Understanding the classes P (Polynomial Time) and NP (Non-deterministic Polynomial Time).</li>
+                    <li>The concept of NP-Completeness.</li>
+                    <li>Approximation algorithms for NP-Hard problems.</li>
+                    <li>**Goal:** Recognizing when a problem is fundamentally too hard to solve efficiently.</li>
+                </ul>
+            </div>
+            
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>React Roadmap: Fundamentals</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'launch-primary': '#3b82f6', // Blue-500
+                        'launch-accent': '#06b6d4',  // Cyan-500
+                        'background-deep': '#0f172a', 
+                        'card-base': '#1e293b',
+                        'text-light': '#f8fafc',
+                        'text-muted': '#94a3b8',
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .radial-bg {
+            background-image: radial-gradient(at 50% 10%, #2563eb 0%, #0f172a 70%);
+        }
+        .module-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: default;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -2px rgba(0,0,0,0.1);
+        }
+        .module-card:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 10px 20px rgba(59,130,246,0.4);
+            border-color: #3b82f6;
+        }
+        .icon-shadow {
+            text-shadow: 0 0 15px rgba(59,130,246,0.7);
+        }
+    </style>
+</head>
+<body class="radial-bg min-h-screen p-6 sm:p-12 text-text-light">
+
+<div class="max-w-7xl mx-auto">
+
+    <!-- Header -->
+    <header class="text-center mb-16">
+        <a href="index.html" class="inline-flex items-center text-launch-accent hover:text-launch-primary transition duration-300 mb-4 text-sm font-semibold">
+            <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path>
+            </svg>
+            Back to Frontend Roadmap
+        </a>
+        <h1 class="text-5xl sm:text-7xl font-extrabold text-launch-primary tracking-tight mb-4">React Fundamentals</h1>
+        <p class="text-2xl text-text-muted">Learn the building blocks of React to build interactive, component-based web applications.</p>
+    </header>
+
+    <!-- Modules -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8 mb-12">
+
+        <!-- 1. Introduction to React -->
+        <div class="module-card bg-card-base rounded-2xl p-6 border-2 border-card-base">
+            <p class="text-5xl mb-3 icon-shadow">📘</p>
+            <h3 class="text-2xl font-bold text-text-light mb-4">1. Introduction to React</h3>
+            <ul class="list-disc list-inside text-text-muted space-y-1">
+                <li>What is React and why use it?</li>
+                <li>Virtual DOM & reactivity</li>
+                <li>JSX syntax & expressions</li>
+                <li>Rendering elements</li>
+            </ul>
+        </div>
+
+        <!-- 2. Components -->
+        <div class="module-card bg-card-base rounded-2xl p-6 border-2 border-card-base">
+            <p class="text-5xl mb-3 icon-shadow">🧩</p>
+            <h3 class="text-2xl font-bold text-text-light mb-4">2. Components</h3>
+            <ul class="list-disc list-inside text-text-muted space-y-1">
+                <li>Functional vs Class components</li>
+                <li>Props: passing data between components</li>
+                <li>State: managing local component data (useState)</li>
+                <li>Event handling in React</li>
+            </ul>
+        </div>
+
+        <!-- 3. Component Lifecycle -->
+        <div class="module-card bg-card-base rounded-2xl p-6 border-2 border-card-base">
+            <p class="text-5xl mb-3 icon-shadow">⏱️</p>
+            <h3 class="text-2xl font-bold text-text-light mb-4">3. Component Lifecycle</h3>
+            <ul class="list-disc list-inside text-text-muted space-y-1">
+                <li>Mounting, updating, unmounting</li>
+                <li>Using <code>useEffect</code> hook for side effects</li>
+            </ul>
+        </div>
+
+        <!-- 4. Conditional Rendering & Lists -->
+        <div class="module-card bg-card-base rounded-2xl p-6 border-2 border-card-base">
+            <p class="text-5xl mb-3 icon-shadow">📑</p>
+            <h3 class="text-2xl font-bold text-text-light mb-4">4. Conditional Rendering & Lists</h3>
+            <ul class="list-disc list-inside text-text-muted space-y-1">
+                <li>Conditional rendering with if, ternary, &&</li>
+                <li>Rendering lists using <code>map</code></li>
+                <li>Keys for dynamic lists</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <footer class="text-center pt-8 border-t border-gray-700/50 mt-12">
+        <p class="text-sm text-text-muted">
+            Completing this page will give you a strong foundation in React fundamentals and prepare you for advanced topics and state management.
+        </p>
+    </footer>
+
+</div>
+
+</body>
+</html>

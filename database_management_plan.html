@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Database Management Syllabus</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #0f172a; color: #f8fafc; }
+        .container-card { background-color: #1e293b; border-left: 5px solid #10b981; }
+        .header-bg { background-color: #1f2937; }
+        .badge { background-color: #10b981; }
+    </style>
+</head>
+<body class="p-6 sm:p-12">
+    <div class="max-w-4xl mx-auto">
+        <header class="mb-8 header-bg p-4 rounded-xl shadow-lg">
+            <a href="backend_development_plan.html" class="text-sm text-gray-400 hover:text-white transition duration-200 block mb-2">← Back to Backend Dashboard</a>
+            <h1 class="text-4xl font-extrabold text-[#10b981] mb-2">🗄️ C. Databases & ORMs</h1>
+            <p class="text-xl text-gray-300">Data persistence, integrity, and retrieval at scale.</p>
+        </header>
+
+        <div class="container-card rounded-xl p-8 shadow-2xl space-y-6">
+            <p class="text-lg text-gray-300">Databases are the core memory of any application. Focus on understanding the **ACID properties** and when to sacrifice rigidity for flexibility.</p>
+
+            <h2 class="text-2xl font-bold text-[#06b6d4] pt-4 border-t border-gray-700">Course Breakdown (Sections C1 - C3)</h2>
+
+            <!-- C1. SQL Databases -->
+            <div class="p-4 rounded-lg bg-gray-800/50">
+                <span class="text-sm font-semibold badge rounded-full px-3 py-1 mb-2 inline-block">C1. Relational Rigor</span>
+                <h3 class="text-xl font-semibold mb-2">SQL Databases (MySQL/PostgreSQL)</h3>
+                <ul class="list-disc pl-6 text-gray-400 space-y-1 text-sm">
+                    <li>Advanced **Joins** (INNER, LEFT, RIGHT) and subqueries.</li>
+                    <li>**Indexing**: How indexes speed up queries (B-trees) and when to use them.</li>
+                    <li>**Transactions** and the ACID principles (Atomicity, Consistency, Isolation, Durability).</li>
+                    <li>Relational modeling: Normalization forms.</li>
+                </ul>
+            </div>
+
+            <!-- C2. NoSQL Databases -->
+            <div class="p-4 rounded-lg bg-gray-800/50">
+                <span class="text-sm font-semibold badge rounded-full px-3 py-1 mb-2 inline-block">C2. Flexible Scaling</span>
+                <h3 class="text-xl font-semibold mb-2">NoSQL Databases (MongoDB/Firestore)</h3>
+                <ul class="list-disc pl-6 text-gray-400 space-y-1 text-sm">
+                    <li>MongoDB basics: documents, collections, and embedded vs. referenced data.</li>
+                    <li>The **Aggregation pipelines** for data processing.</li>
+                    <li>Understanding the **CAP Theorem** and BASE properties.</li>
+                    <li>Determining **When to use NoSQL vs SQL** (e.g., logs, real-time data vs. financial transactions).</li>
+                </ul>
+            </div>
+
+            <!-- C3. ORMs -->
+            <div class="p-4 rounded-lg bg-gray-800/50">
+                <span class="text-sm font-semibold badge rounded-full px-3 py-1 mb-2 inline-block">C3. Code Integration</span>
+                <h3 class="text-xl font-semibold mb-2">Object-Relational Mappers (ORMs)</h3>
+                <ul class="list-disc pl-6 text-gray-400 space-y-1 text-sm">
+                    <li>Key benefits of ORMs (Security, Abstraction, Productivity).</li>
+                    <li>Using **Sequelize, SQLAlchemy, or Eloquent** for standard CRUD operations.</li>
+                    <li>Writing raw SQL queries within the ORM for performance optimization.</li>
+                </ul>
+            </div>
+            
+        </div>
+    </div>
+</body>
+</html>

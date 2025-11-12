@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logical Programming & Algorithms: The Code Engine</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'launch-primary': '#06b6d4', // Cyan-500
+                        'launch-accent': '#10b981',  // Emerald-600
+                        'background-deep': '#0f172a', 
+                        'card-base': '#1e293b',
+                        'text-light': '#f8fafc',
+                        'text-muted': '#94a3b8',
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'sans-serif'],
+                        'mono': ['Source Code Pro', 'monospace'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .radial-bg {
+            /* Distinct radial glow for this orbit */
+            background-image: radial-gradient(at 50% 10%, #164e63 0%, #0f172a 70%);
+        }
+        .module-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+        }
+        .module-card:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 10px 20px rgba(6, 182, 212, 0.4); /* Cyan glow */
+            border-color: #06b6d4;
+        }
+        .icon-shadow {
+            text-shadow: 0 0 15px rgba(6, 182, 212, 0.7);
+        }
+    </style>
+</head>
+<body class="radial-bg min-h-screen p-6 sm:p-12 text-text-light">
+
+    <div class="max-w-7xl mx-auto">
+        
+        <!-- Header -->
+        <header class="text-center mb-16">
+            <a href="index.html" class="inline-flex items-center text-launch-accent hover:text-launch-primary transition duration-300 mb-4 text-sm font-semibold">
+                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                Back to Quantum Leap Roadmap
+            </a>
+            <h1 class="text-5xl sm:text-7xl font-extrabold text-launch-primary tracking-tight mb-4">
+                Logical Programming & Algorithms
+            </h1>
+            <p class="text-2xl text-text-muted">Structuring code, mastering complexity, and solving problems efficiently.</p>
+        </header>
+
+        <!-- Module Grid (Interactive Links) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+            
+            <!-- 1. Python Fundamentals -->
+            <a href="python_fundamentals_plan.html" class="module-card bg-card-base rounded-2xl p-6 border-2 border-card-base hover:border-launch-primary transition duration-300">
+                <p class="text-5xl mb-3 icon-shadow">🐍</p>
+                <h3 class="text-2xl font-bold text-text-light mb-2">1. Python Fundamentals</h3>
+                <p class="text-text-muted text-sm">Idiomatic, clean, and high-performance Python programming.</p>
+            </a>
+
+            <!-- 2. Core Data Structures -->
+            <a href="core_data_structures_plan.html" class="module-card bg-card-base rounded-2xl p-6 border-2 border-card-base hover:border-launch-accent transition duration-300">
+                <p class="text-5xl mb-3 icon-shadow">🏗️</p>
+                <h3 class="text-2xl font-bold text-text-light mb-2">2. Core Data Structures</h3>
+                <p class="text-text-muted text-sm">The building blocks for organizing and managing data efficiently.</p>
+            </a>
+
+            <!-- 3. Fundamental Algorithms -->
+            <a href="fundamental_algorithms_plan.html" class="module-card bg-card-base rounded-2xl p-6 border-2 border-card-base hover:border-launch-primary transition duration-300">
+                <p class="text-5xl mb-3 icon-shadow">⚙️</p>
+                <h3 class="text-2xl font-bold text-text-light mb-2">3. Fundamental Algorithms</h3>
+                <p class="text-text-muted text-sm">Mastering standard techniques for search, sort, and problem-solving.</p>
+            </a>
+
+            <!-- 4. Complexity & Analysis -->
+            <a href="complexity_analysis_plan.html" class="module-card bg-card-base rounded-2xl p-6 border-2 border-card-base hover:border-launch-accent transition duration-300">
+                <p class="text-5xl mb-3 icon-shadow">⏱️</p>
+                <h3 class="text-2xl font-bold text-text-light mb-2">4. Complexity & Analysis</h3>
+                <p class="text-text-muted text-sm">Quantifying efficiency using Big O notation and recurrence relations.</p>
+            </a>
+
+            <!-- 5. Object-Oriented Design -->
+            <a href="design_patterns_plan.html" class="module-card bg-card-base rounded-2xl p-6 border-2 border-card-base hover:border-launch-primary transition duration-300">
+                <p class="text-5xl mb-3 icon-shadow">📐</p>
+                <h3 class="text-2xl font-bold text-text-light mb-2">5. Object-Oriented Design</h3>
+                <p class="text-text-muted text-sm">Building scalable, maintainable, and robust software systems.</p>
+            </a>
+            
+            <!-- 6. Logic Programming (Prolog) - NEW ADDITION -->
+            <a href="prolog_logic_programming_plan.html" class="module-card bg-card-base rounded-2xl p-6 border-2 border-card-base hover:border-launch-accent transition duration-300">
+                <p class="text-5xl mb-3 icon-shadow">💡</p>
+                <h3 class="text-2xl font-bold text-text-light mb-2">6. Logic Programming (Prolog)</h3>
+                <p class="text-text-muted text-sm">Declarative programming for inference, expert systems, and rules.</p>
+            </a>
+            
+        </div>
+        
+        <footer class="text-center pt-8 border-t border-gray-700/50">
+             <p class="text-sm text-text-muted">Focus on *why* algorithms work, not just *how* to implement them.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Core Backend Concepts Syllabus</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #0f172a; color: #f8fafc; }
+        .container-card { background-color: #1e293b; border-left: 5px solid #10b981; }
+        .header-bg { background-color: #1f2937; }
+        .badge { background-color: #10b981; }
+    </style>
+</head>
+<body class="p-6 sm:p-12">
+    <div class="max-w-4xl mx-auto">
+        <header class="mb-8 header-bg p-4 rounded-xl shadow-lg">
+            <a href="backend_development_plan.html" class="text-sm text-gray-400 hover:text-white transition duration-200 block mb-2">← Back to Backend Dashboard</a>
+            <h1 class="text-4xl font-extrabold text-[#10b981] mb-2">🌐 A. Core Backend Concepts</h1>
+            <p class="text-xl text-gray-300">Understanding the internet plumbing before writing the application code.</p>
+        </header>
+
+        <div class="container-card rounded-xl p-8 shadow-2xl space-y-6">
+            <p class="text-lg text-gray-300">This module is pure theory applied in practice. Focus on mastering the **Request-Response cycle** and the difference between session and token security models.</p>
+
+            <h2 class="text-2xl font-bold text-[#06b6d4] pt-4 border-t border-gray-700">Course Breakdown (Sections A1 - A4)</h2>
+
+            <!-- A1. HTTP & APIs -->
+            <div class="p-4 rounded-lg bg-gray-800/50">
+                <span class="text-sm font-semibold badge rounded-full px-3 py-1 mb-2 inline-block">A1. Networking Fundamentals</span>
+                <h3 class="text-xl font-semibold mb-2">HTTP & APIs</h3>
+                <ul class="list-disc pl-6 text-gray-400 space-y-1 text-sm">
+                    <li>The **Request & Response Lifecycle**: DNS, TCP, HTTP.</li>
+                    <li>**REST vs GraphQL**: Architectural patterns and use cases.</li>
+                    <li>**HTTP Methods** (GET, POST, PUT, DELETE, PATCH) and their idempotency.</li>
+                    <li>Key **Status Codes** (2xx, 4xx, 5xx) and common **Headers**.</li>
+                </ul>
+            </div>
+
+            <!-- A2. Authentication & Authorization -->
+            <div class="p-4 rounded-lg bg-gray-800/50">
+                <span class="text-sm font-semibold badge rounded-full px-3 py-1 mb-2 inline-block">A2. Security Layer</span>
+                <h3 class="text-xl font-semibold mb-2">Authentication & Authorization</h3>
+                <ul class="list-disc pl-6 text-gray-400 space-y-1 text-sm">
+                    <li>**Session-based** vs **Token-based** authentication (stateless vs stateful).</li>
+                    <li>Deep dive into **JWT (JSON Web Tokens)**: structure, signing, and security considerations.</li>
+                    <li>**OAuth** basics for third-party logins.</li>
+                </ul>
+            </div>
+
+            <!-- A3. Middleware & Error Handling -->
+            <div class="p-4 rounded-lg bg-gray-800/50">
+                <span class="text-sm font-semibold badge rounded-full px-3 py-1 mb-2 inline-block">A3. Request Processing</span>
+                <h3 class="text-xl font-semibold mb-2">Middleware & Error Handling</h3>
+                <ul class="list-disc pl-6 text-gray-400 space-y-1 text-sm">
+                    <li>How middleware functions stack and modify the request/response objects.</li>
+                    <li>Centralized error logging and structured handling of exceptions.</li>
+                    <li>**Validation of input**: Sanitization and schema enforcement.</li>
+                </ul>
+            </div>
+            
+            <!-- A4. CRUD Operations -->
+            <div class="p-4 rounded-lg bg-gray-800/50">
+                <span class="text-sm font-semibold badge rounded-full px-3 py-1 mb-2 inline-block">A4. Data Manipulation</span>
+                <h3 class="text-xl font-semibold mb-2">CRUD Operations</h3>
+                <ul class="list-disc pl-6 text-gray-400 space-y-1 text-sm">
+                    <li>Mapping HTTP methods (POST, GET, PUT/PATCH, DELETE) to **Create, Read, Update, Delete**.</li>
+                    <li>Designing resource-oriented, **RESTful API** URLs (e.g., `/users/123`).</li>
+                    <li>Handling large read operations (pagination, filtering, sorting).</li>
+                </ul>
+            </div>
+            
+        </div>
+    </div>
+</body>
+</html>

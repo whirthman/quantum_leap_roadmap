@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Quantum Leap Roadmap: 3-Year Synthesis</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        // Core Tech Orbit Colors
+                        'core-primary': '#6366f1', // Indigo
+                        'core-accent': '#10b981',  // Emerald
+                        'core-bg': '#1f2937',      // Dark Slate
+
+                        // Diversification Pillars Colors
+                        'pillar-arch': '#f97316',  // Orange (Architecture)
+                        'pillar-music': '#facc15', // Yellow (Music)
+                        'pillar-pilot': '#06b6d4', // Cyan (Aviation)
+                        'pillar-seaman': '#3b82f6', // Blue (Maritime)
+                        'pillar-lang': '#f43f5e',  // Rose (Language)
+                        'pillar-fitness': '#ef4444',// Red (Fitness)
+
+                        // Base UI Colors
+                        'background-dark': '#0f172a', // Deep Blue Slate
+                        'card-dark': '#1e293b',
+                        'text-light': '#f8fafc',
+                        'text-muted': '#94a3b8',
+                        'project-high': '#facc15', // Yellow for high priority projects
+                        'project-mid': '#10b981', // Emerald for intermediate projects
+                        'project-low': '#6366f1', // Indigo for capstone projects
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'sans-serif'],
+                        'mono': ['Source Code Pro', 'monospace'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .radial-bg {
+            background-image: radial-gradient(at 50% 10%, #1e3a8a 0%, #0f172a 70%);
+        }
+        .core-link, .pillar-link, .project-link {
+            display: block;
+            text-decoration: none;
+            color: inherit;
+        }
+        .core-card, .project-card {
+            box-shadow: 0 0 15px rgba(99, 102, 241, 0.2);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .core-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 0 30px rgba(99, 102, 241, 0.4);
+        }
+        .project-card:hover {
+            transform: scale(1.02);
+            box-shadow: 0 0 40px rgba(255, 255, 255, 0.1);
+        }
+        .pillar-card {
+            transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+        }
+        .pillar-card:hover {
+            transform: scale(1.02);
+            box-shadow: 0 0 40px rgba(255, 255, 255, 0.1);
+        }
+        .text-gradient {
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-image: linear-gradient(to right, #6366f1, #10b981);
+        }
+    </style>
+</head>
+<body class="radial-bg min-h-screen p-6 sm:p-12 text-text-light">
+
+    <div class="max-w-7xl mx-auto">
+        
+        <!-- Header: The Title -->
+        <header class="text-center mb-16">
+            <h1 class="text-5xl sm:text-7xl font-extrabold text-gradient mb-3 tracking-tight">
+                THE QUANTUM LEAP ROADMAP
+            </h1>
+            <p class="text-xl text-text-muted font-mono">3 Years to Synthesis: Tech, Navigation, Fitness & Creativity</p>
+        </header>
+        
+        <!-- Global Summary (Kept static) -->
+        <div class="mb-16 p-6 md:p-8 bg-card-dark rounded-xl border border-core-primary/30 shadow-lg">
+            <div class="flex items-center space-x-4 mb-4 border-b border-gray-700 pb-4">
+                <svg class="w-8 h-8 text-core-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c1.657 0 3 .895 3 2s-1.343 2-3 2-3-.895-3-2 1.343-2 3-2zM8 17v-1a3 3 0 016 0v1"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0z"></path></svg>
+                <h2 class="text-2xl font-bold text-text-light">Current Focus Allocation (Year 1)</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6 text-center">
+                <div class="p-3 bg-core-bg rounded-lg">
+                    <p class="text-3xl font-extrabold text-core-primary">~65%</p>
+                    <p class="text-sm text-text-muted mt-1">Core Orbit (CS & Software)</p>
+                </div>
+                <div class="p-3 bg-core-bg rounded-lg">
+                    <p class="text-3xl font-extrabold text-pillar-arch">~15%</p>
+                    <p class="text-sm text-text-muted mt-1">Arch./Music Pillars</p>
+                </div>
+                <div class="p-3 bg-core-bg rounded-lg">
+                    <p class="text-3xl font-extrabold text-pillar-fitness">~10%</p>
+                    <p class="text-sm text-text-muted mt-1">Tactical Fitness & Health</p>
+                </div>
+                <div class="p-3 bg-core-bg rounded-lg">
+                    <p class="text-3xl font-extrabold text-pillar-pilot">~10%</p>
+                    <p class="text-sm text-text-muted mt-1">Navigation & Language</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 1: CORE ORBIT (Now All Links) -->
+        <h2 class="text-4xl font-bold mb-8 text-core-accent border-b border-core-accent/50 pb-3">
+            I. CORE ORBIT (12 Key Modules)
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-20">
+            
+            <!-- 1. Core Mathematical Foundations -->
+            <div class="core-card bg-card-dark rounded-xl p-6 border border-core-primary/50 flex flex-col justify-between">
+                <a href="core_math_plan.html" class="core-link">
+                    <div class="flex items-start space-x-4 mb-4">
+                        <span class="text-3xl">📐</span>
+                        <div>
+                            <h3 class="text-xl font-bold text-text-light">Core Mathematical Foundations</h3>
+                            <p class="text-xs font-mono text-text-muted">6 Key Topics: Calculus, Linear Algebra, etc.</p>
+                        </div>
+                    </div>
+                    <div class="mt-4"><div class="w-full h-2 rounded-full bg-core-bg"><div class="h-2 rounded-full" style="width: 50%; background-color: #6366f1;"></div></div></div>
+                </a>
+            </div>
+            
+            <!-- 2. Logical Programming -->
+            <div class="core-card bg-card-dark rounded-xl p-6 border border-core-accent/50 flex flex-col justify-between">
+                <a href="logical_programming_plan.html" class="core-link">
+                    <div class="flex items-start space-x-4 mb-4">
+                        <span class="text-3xl">🧩</span>
+                        <div>
+                            <h3 class="text-xl font-bold text-text-light">Logical Programming</h3>
+                            <p class="text-xs font-mono text-text-muted">Prolog, Algorithms & Data Structures</p>
+                        </div>
+                    </div>
+                    <div class="mt-4"><div class="w-full h-2 rounded-full bg-core-bg"><div class="h-2 rounded-full" style="width: 75%; background-color: #10b981;"></div></div></div>
+                </a>
+            </div>
+
+            <!-- 3. Backend Development -->
+            <div class="core-card bg-card-dark rounded-xl p-6 border border-core-primary/50 flex flex-col justify-between">
+                <a href="backend_development_plan.html" class="core-link">
+                    <div class="flex items-start space-x-4 mb-4">
+                        <span class="text-3xl">🌐</span>
+                        <div>
+                            <h3 class="text-xl font-bold text-text-light">Backend Development</h3>
+                            <p class="text-xs font-mono text-text-muted">Languages, Databases, Workflow Integration</p>
+                        </div>
+                    </div>
+                    <div class="mt-4"><div class="w-full h-2 rounded-full bg-core-bg"><div class="h-2 rounded-full" style="width: 40%; background-color: #6366f1;"></div></div></div>
+                </a>
+            </div>
+            
+            <!-- 4. Frontend Development -->
+            <div class="core-card bg-card-dark rounded-xl p-6 border border-core-accent/50 flex flex-col justify-between">
+                <a href="frontend_plan.html" class="core-link">
+                    <div class="flex items-start space-x-4 mb-4">
+                        <span class="text-3xl">📱</span>
+                        <div>
+                            <h3 class="text-xl font-bold text-text-light">Frontend Development</h3>
+                            <p class="text-xs font-mono text-text-muted">React, Next.js, and Mobile Frameworks</p>
+                        </div>
+                    </div>
+                    <div class="mt-4"><div class="w-full h-2 rounded-full bg-core-bg"><div class="h-2 rounded-full" style="width: 60%; background-color: #10b981;"></div></div></div>
+                </a>
+            </div>
+            
+            <!-- 5. Machine Learning & AI -->
+            <div class="core-card bg-card-dark rounded-xl p-6 border border-core-primary/50 flex flex-col justify-between">
+                <a href="ml_ai_plan.html" class="core-link">
+                    <div class="flex items-start space-x-4 mb-4">
+                        <span class="text-3xl">🧠</span>
+                        <div>
+                            <h3 class="text-xl font-bold text-text-light">Machine Learning & AI</h3>
+                            <p class="text-xs font-mono text-text-muted">Deep Learning, Reinforcement Learning, NLP</p>
+                        </div>
+                    </div>
+                    <div class="mt-4"><div class="w-full h-2 rounded-full bg-core-bg"><div class="h-2 rounded-full" style="width: 25%; background-color: #6366f1;"></div></div></div>
+                </a>
+            </div>
+            
+            <!-- 6. Algorithmic Trading & Bots -->
+            <div class="core-card bg-card-dark rounded-xl p-6 border border-core-accent/50 flex flex-col justify-between">
+                <a href="algo_trading_plan.html" class="core-link">
+                    <div class="flex items-start space-x-4 mb-4">
+                        <span class="text-3xl">📈</span>
+                        <div>
+                            <h3 class="text-xl font-bold text-text-light">Algorithmic Trading & Bots</h3>
+                            <p class="text-xs font-mono text-text-muted">Finance Basics, Python Implementation, ML</p>
+                        </div>
+                    </div>
+                    <div class="mt-4"><div class="w-full h-2 rounded-full bg-core-bg"><div class="h-2 rounded-full" style="width: 85%; background-color: #10b981;"></div></div></div>
+                </a>
+            </div>
+            
+            <!-- 7. Spanish -->
+            <div class="core-card bg-card-dark rounded-xl p-6 border border-core-primary/50 flex flex-col justify-between">
+                <a href="spanish_plan.html" class="core-link">
+                    <div class="flex items-start space-x-4 mb-4">
+                        <span class="text-3xl">🇪🇸</span>
+                        <div>
+                            <h3 class="text-xl font-bold text-text-light">Spanish Language</h3>
+                            <p class="text-xs font-mono text-text-muted">Consistent daily practice to B2 fluency</p>
+                        </div>
+                    </div>
+                    <div class="mt-4"><div class="w-full h-2 rounded-full bg-core-bg"><div class="h-2 rounded-full" style="width: 33%; background-color: #6366f1;"></div></div></div>
+                </a>
+            </div>
+            
+            <!-- 8. Personal Discipline & Energy Management -->
+            <div class="core-card bg-card-dark rounded-xl p-6 border border-core-accent/50 flex flex-col justify-between">
+                <a href="discipline_plan.html" class="core-link">
+                    <div class="flex items-start space-x-4 mb-4">
+                        <span class="text-3xl">🧘</span>
+                        <div>
+                            <h3 class="text-xl font-bold text-text-light">Personal Discipline & Energy Management</h3>
+                            <p class="text-xs font-mono text-text-muted">Mindfulness, productivity, and focus techniques</p>
+                        </div>
+                    </div>
+                    <div class="mt-4"><div class="w-full h-2 rounded-full bg-core-bg"><div class="h-2 rounded-full" style="width: 90%; background-color: #10b981;"></div></div></div>
+                </a>
+            </div>
+            
+            <!-- 9. DevOps & Cloud Fundamentals -->
+            <div class="core-card bg-card-dark rounded-xl p-6 border border-core-primary/50 flex flex-col justify-between">
+                <a href="devops_plan.html" class="core-link">
+                    <div class="flex items-start space-x-4 mb-4">
+                        <span class="text-3xl">☁️</span>
+                        <div>
+                            <h3 class="text-xl font-bold text-text-light">DevOps & Cloud Fundamentals</h3>
+                            <p class="text-xs font-mono text-text-muted">CI/CD, Docker, AWS/Azure/GCP, Monitoring</p>
+                        </div>
+                    </div>
+                    <div class="mt-4"><div class="w-full h-2 rounded-full bg-core-bg"><div class="h-2 rounded-full" style="width: 55%; background-color: #6366f1;"></div></div></div>
+                </a>
+            </div>
+            
+            <!-- 10. Project Management / Agile Practices -->
+            <div class="core-card bg-card-dark rounded-xl p-6 border border-core-accent/50 flex flex-col justify-between">
+                <a href="agile_plan.html" class="core-link">
+                    <div class="flex items-start space-x-4 mb-4">
+                        <span class="text-3xl">🚀</span>
+                        <div>
+                            <h3 class="text-xl font-bold text-text-light">Project Management / Agile Practices</h3>
+                            <p class="text-xs font-mono text-text-muted">Scrum, Kanban, Sprint Planning, User Stories</p>
+                        </div>
+                    </div>
+                    <div class="mt-4"><div class="w-full h-2 rounded-full bg-core-bg"><div class="h-2 rounded-full" style="width: 70%; background-color: #10b981;"></div></div></div>
+                </a>
+            </div>
+            
+            <!-- 11. Mobile App Optimization -->
+            <div class="core-card bg-card-dark rounded-xl p-6 border border-core-primary/50 flex flex-col justify-between">
+                <a href="mobile_opt_plan.html" class="core-link">
+                    <div class="flex items-start space-x-4 mb-4">
+                        <span class="text-3xl">🔋</span>
+                        <div>
+                            <h3 class="text-xl font-bold text-text-light">Mobile App Optimization</h3>
+                            <p class="text-xs font-mono text-text-muted">Rendering, Memory, Network, App Size Reduction</p>
+                        </div>
+                    </div>
+                    <div class="mt-4"><div class="w-full h-2 rounded-full bg-core-bg"><div class="h-2 rounded-full" style="width: 45%; background-color: #6366f1;"></div></div></div>
+                </a>
+            </div>
+            
+            <!-- 12. Cybersecurity & IoT -->
+            <div class="core-card bg-card-dark rounded-xl p-6 border border-core-accent/50 flex flex-col justify-between">
+                <a href="cybersecurity_iot_plan.html" class="core-link">
+                    <div class="flex items-start space-x-4 mb-4">
+                        <span class="text-3xl">🔒</span>
+                        <div>
+                            <h3 class="text-xl font-bold text-text-light">Cybersecurity & IoT</h3>
+                            <p class="text-xs font-mono text-text-muted">Auth, Secure APIs, Data Privacy & Electronics</p>
+                        </div>
+                    </div>
+                    <div class="mt-4"><div class="w-full h-2 rounded-full bg-core-bg"><div class="h-2 rounded-full" style="width: 65%; background-color: #10b981;"></div></div></div>
+                </a>
+            </div>
+        </div>
+        
+        <!-- Section 2: DIVERSIFICATION PILLARS (Links remain intact) -->
+        <h2 class="text-4xl font-bold mb-8 text-pillar-arch border-b border-pillar-arch/50 pb-3">
+            II. DIVERSIFICATION PILLARS
+        </h2>
+        
+        <!-- Pillar Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-20">
+            
+            <!-- Pillar 1: Architecture -->
+            <div class="pillar-card bg-card-dark rounded-xl p-6 border-l-8 border-pillar-arch shadow-xl">
+                <a href="architecture_plan.html" class="pillar-link">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <span class="text-3xl" style="color: #f97316;">🏛️</span>
+                        <h3 class="text-xl font-bold text-pillar-arch">ARCHITECTURE & DESIGN</h3>
+                    </div>
+                    <p class="text-text-muted mb-3 text-sm">Targeted for integration in **Year 1**. High-load, dedicated focus area.</p>
+                    <ul class="list-disc pl-5 space-y-1 text-text-light text-sm">
+                        <li>**BIM Revit Architecture** Mastery.</li>
+                        <li>Part-time classes (general academic).</li>
+                    </ul>
+                </a>
+            </div>
+
+            <!-- Pillar 2: Creative Arts -->
+            <div class="pillar-card bg-card-dark rounded-xl p-6 border-l-8 border-pillar-music shadow-xl">
+                <a href="sound_beatmaking_plan.html" class="pillar-link">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <span class="text-3xl" style="color: #facc15;">🎧</span>
+                        <h3 class="text-xl font-bold text-pillar-music">SOUND & BEATMAKING</h3>
+                    </div>
+                    <p class="text-text-muted mb-3 text-sm">Targeted for practical, creative output in **Year 1**.</p>
+                    <ul class="list-disc pl-5 space-y-1 text-text-light text-sm">
+                        <li>Beatmaking Production & DAW Proficiency.</li>
+                        <li>Sound Engineering Basics.</li>
+                    </ul>
+                </a>
+            </div>
+
+            <!-- Pillar 3: Aviation -->
+            <div class="pillar-card bg-card-dark rounded-xl p-6 border-l-8 border-pillar-pilot shadow-xl">
+                <a href="airforce_prep_plan.html" class="pillar-link">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <span class="text-3xl" style="color: #06b6d4;">✈️</span>
+                        <h3 class="text-xl font-bold text-pillar-pilot">AVIATION, PILOTING & AIR FORCE PREP</h3>
+                    </div>
+                    <p class="text-text-muted mb-3 text-sm">Long-term dream starting with focused prep in **Year 1**.</p>
+                    <ul class="list-disc pl-5 space-y-1 text-text-light text-sm">
+                        <li>HOTAS Setup & Flight Simulation Practice.</li>
+                        <li>Basic Flight Navigation & Theory (Private Pilot focus).</li>
+                    </ul>
+                </a>
+            </div>
+            
+            <!-- Pillar 4: Maritime Dream -->
+            <div class="pillar-card bg-card-dark rounded-xl p-6 border-l-8 border-pillar-seaman shadow-xl">
+                <a href="navy_prep_plan.html" class="pillar-link">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <span class="text-3xl" style="color: #3b82f6;">🚢</span>
+                        <h3 class="text-xl font-bold text-pillar-seaman">MARITIME & DECK OFFICER (NAVY PREP)</h3>
+                    </div>
+                    <p class="text-text-muted mb-3 text-sm">Crucial enrollment phase targeted for **Year 2**.</p>
+                    <ul class="list-disc pl-5 space-y-1 text-text-light text-sm">
+                        <li>Research & Selection of Seamanship School (Ghana/Abroad).</li>
+                        <li>Prepare for enrollment and commitment to Deck Officer training.</li>
+                    </ul>
+                </a>
+            </div>
+            
+            <!-- Pillar 5: Language (This is a pillar and a core module, link stays with the pillar filename) -->
+            <div class="pillar-card bg-card-dark rounded-xl p-6 border-l-8 border-pillar-lang shadow-xl">
+                <a href="spanish_plan.html" class="pillar-link">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <span class="text-3xl" style="color: #f43f5e;">🗣️</span>
+                        <h3 class="text-xl font-bold text-pillar-lang">LANGUAGE (SPANISH)</h3>
+                    </div>
+                    <p class="text-text-muted mb-3 text-sm">An essential ongoing component integrated into the entire **3-Year** plan.</p>
+                    <ul class="list-disc pl-5 space-y-1 text-text-light text-sm">
+                        <li>Maintain daily/weekly practice consistency.</li>
+                        <li>Target B2 proficiency level by end of Year 3.</li>
+                    </ul>
+                </a>
+            </div>
+            
+            <!-- Pillar 6: Fitness -->
+            <div class="pillar-card bg-card-dark rounded-xl p-6 border-l-8 border-pillar-fitness shadow-xl">
+                <a href="tactical_fitness_plan.html" class="pillar-link">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <span class="text-3xl" style="color: #ef4444;">💪</span>
+                        <h3 class="text-xl font-bold text-pillar-fitness">TACTICAL FITNESS & DISCIPLINE</h3>
+                    </div>
+                    <p class="text-text-muted mb-3 text-sm">A foundational, non-negotiable component running **3 Years** (Air Force/Navy readiness).</p>
+                    <ul class="list-disc pl-5 space-y-1 text-text-light text-sm">
+                        <li>Pre-Military Fitness Training (Cardio, Strength, Endurance).</li>
+                        <li>Strict Exercise Regimen & Discipline.</li>
+                    </ul>
+                </a>
+            </div>
+
+        </div>
+
+        <!-- --- PROJECT SYNTHESIS SECTION --- -->
+        <hr class="border-gray-700 mt-16 mb-8">
+
+        <h2 class="text-4xl font-bold mb-8 text-pillar-lang border-b border-pillar-lang/50 pb-3">
+            III. PROJECT SYNTHESIS (The Application Layer)
+        </h2>
+
+        <!-- Year 1 Projects -->
+        <h3 class="text-2xl font-semibold mb-6 text-project-high">📅 Year 1 – Testing & Foundation Projects (Focus: Integration)</h3>
+        <p class="text-text-muted mb-6">These are smaller, guided applications designed to integrate your core learning (Backend, Frontend, ML basics, Sound Engineering) into deployable services.</p>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+            
+            <!-- HIGH PRIORITY NEW PROJECT: Live Internet Radio -->
+            <div class="project-card bg-card-dark rounded-xl p-6 border border-project-high/80 shadow-xl">
+                <div class="project-link">
+                    <div class="flex items-center space-x-3 mb-3">
+                        <span class="text-3xl text-project-high">🎙️</span>
+                        <h4 class="text-xl font-bold text-text-light">Live Internet Radio & Podcast Studio (HIGH PRIORITY)</h4>
+                    </div>
+                    <p class="text-text-muted text-sm">**Goal:** Go live with your production skills. Backend streaming, user interface, basic chat/reaction features. Prepares for Year 3 video upgrade.</p>
+                    <div class="mt-4 text-xs font-mono text-project-high">Tech: Streaming Protocol, Node.js/Python Backend, Frontend (React)</div>
+                </div>
+            </div>
+
+            <!-- Washing Bay Booking App -->
+            <div class="project-card bg-card-dark rounded-xl p-6 border border-project-high/50 shadow-lg">
+                <div class="project-link">
+                    <div class="flex items-center space-x-3 mb-3">
+                        <span class="text-3xl text-core-primary">🚿</span>
+                        <h4 class="text-xl font-bold text-text-light">Washing Bay Booking App</h4>
+                    </div>
+                    <p class="text-text-muted text-sm">**Goal:** Master booking slots, payment integration, and simple user/admin dashboards.</p>
+                    <div class="mt-4 text-xs font-mono text-core-primary">Tech: Backend APIs, React Frontend, Auth, Database</div>
+                </div>
+            </div>
+
+            <!-- Pharmacy App (Lite Version) -->
+            <div class="project-card bg-card-dark rounded-xl p-6 border border-project-high/50 shadow-lg">
+                <div class="project-link">
+                    <div class="flex items-center space-x-3 mb-3">
+                        <span class="text-3xl text-core-primary">💊</span>
+                        <h4 class="text-xl font-bold text-text-light">Pharmacy App (Lite)</h4>
+                    </div>
+                    <p class="text-text-muted text-sm">**Goal:** Practice SQL database management and role-based access control (pharmacist vs. user).</p>
+                    <div class="mt-4 text-xs font-mono text-core-primary">Tech: SQL, REST APIs, Role-based Auth</div>
+                </div>
+            </div>
+
+            <!-- Trading Bot (Prototype) -->
+            <div class="project-card bg-card-dark rounded-xl p-6 border border-project-high/50 shadow-lg">
+                <div class="project-link">
+                    <div class="flex items-center space-x-3 mb-3">
+                        <span class="text-3xl text-core-accent">🤖</span>
+                        <h4 class="text-xl font-bold text-text-light">Trading Bot (Prototype)</h4>
+                    </div>
+                    <p class="text-text-muted text-sm">**Goal:** Fetch real-time data from APIs and apply basic ML regression for prediction.</p>
+                    <div class="mt-4 text-xs font-mono text-core-accent">Tech: Python, API Integration, Basic ML</div>
+                </div>
+            </div>
+
+            <!-- Simple ML Project -->
+            <div class="project-card bg-card-dark rounded-xl p-6 border border-project-high/50 shadow-lg">
+                <div class="project-link">
+                    <div class="flex items-center space-x-3 mb-3">
+                        <span class="text-3xl text-core-accent">📊</span>
+                        <h4 class="text-xl font-bold text-text-light">Simple ML Project (Classification/Regression)</h4>
+                    </div>
+                    <p class="text-text-muted text-sm">**Goal:** Solidify core ML concepts (e.g., spam detection, price prediction).</p>
+                    <div class="mt-4 text-xs font-mono text-core-accent">Tech: Python (TensorFlow/PyTorch), Data Science</div>
+                </div>
+            </div>
+            
+        </div>
+
+        <!-- Year 2 Projects -->
+        <h3 class="text-2xl font-semibold mb-6 text-project-mid">📅 Year 2 – Intermediate & IoT/AI Projects (Focus: Scaling & Specialization)</h3>
+        <p class="text-text-muted mb-6">These projects require combining multiple core skills (ML + Backend + IoT) and introducing more complex integrations like video and real-time tracking.</p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+            
+            <!-- Pharmacy App (Advanced Version) -->
+            <div class="project-card bg-card-dark rounded-xl p-6 border border-project-mid/80 shadow-xl">
+                <div class="project-link">
+                    <div class="flex items-center space-x-3 mb-3">
+                        <span class="text-3xl text-core-accent">🩺</span>
+                        <h4 class="text-xl font-bold text-text-light">Pharmacy App (Advanced)</h4>
+                    </div>
+                    <p class="text-text-muted text-sm">**Goal:** Integrate video consultations and an AI chatbot for symptom checking/assistance.</p>
+                    <div class="mt-4 text-xs font-mono text-core-accent">Tech: WebRTC, AI/ML Chatbot Integration</div>
+                </div>
+            </div>
+
+            <!-- AI-Assisted Waste Management (Mini version) -->
+            <div class="project-card bg-card-dark rounded-xl p-6 border border-project-mid/80 shadow-xl">
+                <div class="project-link">
+                    <div class="flex items-center space-x-3 mb-3">
+                        <span class="text-3xl text-core-primary">🗑️</span>
+                        <h4 class="text-xl font-bold text-text-light">AI Waste Management (Mini)</h4>
+                    </div>
+                    <p class="text-text-muted text-sm">**Goal:** Implement geolocation tracking for collection trucks and real-time notifications.</p>
+                    <div class="mt-4 text-xs font-mono text-core-primary">Tech: Geolocation APIs, React Native, Real-time Backend</div>
+                </div>
+            </div>
+
+            <!-- IoT Surveillance System -->
+            <div class="project-card bg-card-dark rounded-xl p-6 border border-project-mid/80 shadow-xl">
+                <div class="project-link">
+                    <div class="flex items-center space-x-3 mb-3">
+                        <span class="text-3xl text-core-primary">🚨</span>
+                        <h4 class="text-xl font-bold text-text-light">IoT Surveillance System</h4>
+                    </div>
+                    <p class="text-text-muted text-sm">**Goal:** Learn deep IoT integration, backend video streaming, and mobile monitoring (using low-power devices like ESP32).</p>
+                    <div class="mt-4 text-xs font-mono text-core-primary">Tech: ESP32/Arduino, IoT Backend, Mobile App</div>
+                </div>
+            </div>
+
+            <!-- Binary Trading Bot (Intermediate) -->
+            <div class="project-card bg-card-dark rounded-xl p-6 border border-project-mid/80 shadow-xl">
+                <div class="project-link">
+                    <div class="flex items-center space-x-3 mb-3">
+                        <span class="text-3xl text-core-accent">⚙️</span>
+                        <h4 class="text-xl font-bold text-text-light">Binary Trading Bot (Intermediate)</h4>
+                    </div>
+                    <p class="text-text-muted text-sm">**Goal:** Automated trading on a demo account using basic Reinforcement Learning (RL) concepts.</p>
+                    <div class="mt-4 text-xs font-mono text-core-accent">Tech: Reinforcement Learning, WebSockets, Trading APIs</div>
+                </div>
+            </div>
+            
+        </div>
+
+        <!-- Year 3 Projects -->
+        <h3 class="text-2xl font-semibold mb-6 text-project-low">📅 Year 3 – Capstone Projects (Focus: Market-Ready Scale)</h3>
+        <p class="text-text-muted mb-6">These are large-scale, enterprise-level applications requiring robust architecture, cloud scalability, and advanced use of all previous modules.</p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+            <!-- Online TV & Video Streaming Platform -->
+            <div class="project-card bg-card-dark rounded-xl p-6 border border-project-low/80 shadow-xl">
+                <div class="project-link">
+                    <div class="flex items-center space-x-3 mb-3">
+                        <span class="text-3xl text-pillar-music">📺</span>
+                        <h4 class="text-xl font-bold text-text-light">Online TV & Video Streaming Platform (UPGRADE)</h4>
+                    </div>
+                    <p class="text-text-muted text-sm">**Goal:** A full-featured upgrade from the radio app, supporting live video conferencing (guest hosting), custom streaming, mixing/mastering integration (DAW).</p>
+                    <div class="mt-4 text-xs font-mono text-pillar-music">Tech: WebRTC, Cloud Streaming, Microservices, DAW Integration APIs</div>
+                </div>
+            </div>
+            
+            <!-- Waste Management App (Uber-Type) -->
+            <div class="project-card bg-card-dark rounded-xl p-6 border border-project-low/80 shadow-xl">
+                <div class="project-link">
+                    <div class="flex items-center space-x-3 mb-3">
+                        <span class="text-3xl text-core-primary">🚚</span>
+                        <h4 class="text-xl font-bold text-text-light">Waste Management App (Uber-Type)</h4>
+                    </div>
+                    <p class="text-text-muted text-sm">**Goal:** Build the complete system: customer app, driver app, admin dashboard. Focus on scalability and security.</p>
+                    <div class="mt-4 text-xs font-mono text-core-primary">Tech: Full-Stack Cloud Deployment, Multi-Platform</div>
+                </div>
+            </div>
+
+            <!-- Gas Delivery App -->
+            <div class="project-card bg-card-dark rounded-xl p-6 border border-project-low/80 shadow-xl">
+                <div class="project-link">
+                    <div class="flex items-center space-x-3 mb-3">
+                        <span class="text-3xl text-core-primary">⛽</span>
+                        <h4 class="text-xl font-bold text-text-light">Gas Delivery App</h4>
+                    </div>
+                    <p class="text-text-muted text-sm">**Goal:** Implement advanced route optimization algorithms for drivers and robust payment gateways.</p>
+                    <div class="mt-4 text-xs font-mono text-core-primary">Tech: Route Optimization, Microservices, Payments</div>
+                </div>
+            </div>
+
+            <!-- Church Social Network App -->
+            <div class="project-card bg-card-dark rounded-xl p-6 border border-project-low/80 shadow-xl">
+                <div class="project-link">
+                    <div class="flex items-center space-x-3 mb-3">
+                        <span class="text-3xl text-pillar-arch">🙏</span>
+                        <h4 class="text-xl font-bold text-text-light">Church Social Network App (TikTok/Zoom Mix)</h4>
+                    </div>
+                    <p class="text-text-muted text-sm">**Goal:** Complex social platform with live video/audio, member profiles, scheduling, and donation systems.</p>
+                    <div class="mt-4 text-xs font-mono text-pillar-arch">Tech: WebRTC, Complex Database Schema, Scalable Backend</div>
+                </div>
+            </div>
+
+            <!-- Trading Bots (Advanced) -->
+            <div class="project-card bg-card-dark rounded-xl p-6 border border-project-low/80 shadow-xl">
+                <div class="project-link">
+                    <div class="flex items-center space-x-3 mb-3">
+                        <span class="text-3xl text-core-accent">💰</span>
+                        <h4 class="text-xl font-bold text-text-light">Trading Bots (Advanced)</h4>
+                    </div>
+                    <p class="text-text-muted text-sm">**Goal:** Fully autonomous, risk-managed Forex/Binary bots using advanced ML deployed 24/7 on the cloud.</p>
+                    <div class="mt-4 text-xs font-mono text-core-accent">Tech: Heavy ML/RL, Cloud Ops, Low-Latency APIs</div>
+                </div>
+            </div>
+
+            <!-- IoT Wearable for Tracking -->
+            <div class="project-card bg-card-dark rounded-xl p-6 border border-project-low/80 shadow-xl">
+                <div class="project-link">
+                    <div class="flex items-center space-x-3 mb-3">
+                        <span class="text-3xl text-pillar-fitness">🛰️</span>
+                        <h4 class="text-xl font-bold text-text-light">IoT Wearable for Tracking</h4>
+                    </div>
+                    <p class="text-text-muted text-sm">**Goal:** High-spec device integration for geolocation and live secure streaming (military/security scenarios).</p>
+                    <div class="mt-4 text-xs font-mono text-pillar-fitness">Tech: Native Device Sensor Integration, Secure Mobile Backend</div>
+                </div>
+            </div>
+            
+        </div>
+        
+    </div>
+
+</body>
+</html>
